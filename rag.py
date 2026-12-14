@@ -67,7 +67,7 @@ def answer(question: str) -> dict:
             "GEMINI_API_KEY is not set. Please configure it in your .env file."
         )
 
-    model_name = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+    model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
 
     store = get_vector_store()
     chunks = store.query(question, top_k=6)
